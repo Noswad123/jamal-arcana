@@ -1,4 +1,4 @@
-# Jamal Arcana
+# Arcana
 
 In an attempt to RICE his computer, Jamal stumbled upon a pathway to an ancient magical universe.
 
@@ -8,14 +8,13 @@ In an attempt to RICE his computer, Jamal stumbled upon a pathway to an ancient 
 
 ## Veiled Form
 
-- A local-first ecosystem of small tools, documentation, naming conventions, and integration recipes for making a computer feel personal and enchanted. See the [Jamal Arcana README](https://github.com/Noswad123/jamal-arcana/blob/main/README.md).
+- A local-first ecosystem of small tools, documentation, naming conventions, and integration recipes for making a computer feel personal and enchanted. See the [Arcana README](https://github.com/Noswad123/arcana/blob/main/README.md).
 - The real-world design studio and documentation home for the apps, packages, and shared lore language.
 
 ## Arcane Form
 
 - The beautiful hidden order beneath commands, paths, tools, daemons, and rituals.
 - A digital landscape where the apps and the story live: a mythic software universe that treats tools as both practical utilities and named arcana.
-- “Jamal” may be understood inside the universe as a hidden creator-name or divine principle of beauty.
 
 ## Working Canon
 
@@ -72,9 +71,7 @@ In an attempt to RICE his computer, Jamal stumbled upon a pathway to an ancient 
 
 ## Etymology
 
-- Jamal means “most beautiful” in Arabic.
 - Arcana establishes the magical frame: hidden knowledge, ritual language, and named powers.
 
 ## Lore Notes
 
-- Explore whether “Jamal” remains only the narrator's name for the digital landscape, or becomes a hidden creator-name inside the universe.

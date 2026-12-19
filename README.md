@@ -6,6 +6,8 @@ Jamal Arcana is the umbrella and documentation home for the fantasy-inspired too
 
 It is not the source repository for each package. Each tool lives in its own repository with its own installation path, release cadence, and issue tracker. Jamal Arcana explains the shared design language, package boundaries, lore, and integration recipes.
 
+Repository identity: this ecosystem repository is being prepared for the target name [`Noswad123/arcana`](https://github.com/Noswad123/arcana); it is still `Noswad123/jamal-arcana` on GitHub. These docs are rename preparation, not proof that the remote changed. **Jamal Arcana** remains the display name. Homebrew distribution is separate: [`Noswad123/homebrew-arcana`](https://github.com/Noswad123/homebrew-arcana), which the tap name `Noswad123/arcana` resolves to.
+
 ## Tools
 
 | Tool | Purpose | Repo |
@@ -39,13 +41,13 @@ Jamal Arcana docs and package repositories use the MIT License unless a future p
 
 Start here:
 
+- [`docs/index.md`](docs/index.md) — documentation navigation, including operations
 - [`docs/VISION.md`](docs/VISION.md) — purpose, philosophy, and tool criteria
 - [`docs/TOOLS.md`](docs/TOOLS.md) — catalog of current and future tools
-- [`docs/INSTALL.md`](docs/INSTALL.md) — Homebrew and source installation paths
+- [Homebrew installation README](https://github.com/Noswad123/homebrew-arcana/blob/main/README.md#install) — distribution installation guidance; individual tool repos cover source installs
 - [`docs/COMPOSITION.md`](docs/COMPOSITION.md) — how tools work together through the shell
 - [`docs/GLOSSARY.md`](docs/GLOSSARY.md) — naming, worldbuilding, classifications, domains, and tone
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — ecosystem rules and package boundaries
-- [`docs/RELEASES.md`](docs/RELEASES.md) — release status and roadmap
 - [`docs/WEBSITE.md`](docs/WEBSITE.md) — website integration plan
 
 ## Composition example
